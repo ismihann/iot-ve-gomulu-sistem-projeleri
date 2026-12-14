@@ -5,7 +5,7 @@
 **İki bilgisayarın internet olmadan, yalnızca 433 MHz LoRa radyo üzerinden haberleştiği oylamalı bir forum.**
 Donanımı (lehim dahil), LoRa sürücüsünü, güvenilir iletim katmanını ve web arayüzünü sıfırdan kendimiz yaptık.
 
-![İki bilgisayar ve iki Pico + Ra-01 düğümüyle çalışan sistem](docs/gorseller/iki-bilgisayar-kurulum.jpg)
+![İki bilgisayar ve iki Pico + Ra-01 düğümüyle çalışan sistem](docs/gorseller/iki-bilgisayar-kurulum.jpeg)
 
 ---
 
@@ -74,7 +74,7 @@ Malzemeleri kendimiz aldık. Ra-01 modülleri kablosuz, çıplak pinlerle geldi.
 | Micro-USB kablo | 2 |
 
 <p align="center">
-  <img src="docs/gorseller/ra01-lehim.jpg" alt="Kabloları lehimlenmiş Ra-01 modülü" width="300">
+  <img src="docs/gorseller/ra01-lehim.png" alt="Kabloları lehimlenmiş Ra-01 modülü" width="300">
 </p>
 <p align="center"><em>Pinlerine kabloları kendimiz lehimlediğimiz Ra-01 modülü.</em></p>
 
@@ -82,8 +82,8 @@ Her bilgisayarın kendi düğümü var: bir Pico 2, bir Ra-01 ve bir 433 MHz ant
 
 <table align="center">
   <tr>
-    <td align="center"><img src="docs/gorseller/dugum-benim-bilgisayarim.jpg" alt="Birinci düğüm: Pico 2 ve Ra-01" width="380"></td>
-    <td align="center"><img src="docs/gorseller/dugum-arkadasimin-bilgisayari.jpg" alt="İkinci düğüm: Pico 2 ve Ra-01" width="380"></td>
+    <td align="center"><img src="docs/gorseller/dugum-benim-bilgisayarim.jpeg" alt="Birinci düğüm: Pico 2 ve Ra-01" width="380"></td>
+    <td align="center"><img src="docs/gorseller/dugum-arkadasimin-bilgisayari.jpeg" alt="İkinci düğüm: Pico 2 ve Ra-01" width="380"></td>
   </tr>
   <tr>
     <td align="center"><em>1. düğüm: benim bilgisayarıma bağlı Pico 2 + Ra-01</em></td>
@@ -178,11 +178,11 @@ ortak-kursu-lora/
 
 **Düğüm A:** @betul "kampüse ağaç dikmeliyiz" önerisini açtı. Öneri, oy beklerken radyoyla B'ye ulaştı.
 
-![Düğüm A ekranı](docs/gorseller/site-dugum-a.jpg)
+![Düğüm A ekranı](docs/gorseller/site-dugum-a.jpeg)
 
 **Düğüm B:** Aynı öneri, gönderen düğümü (`DÜĞÜM A`) etiketiyle burada da görünüyor ve oylanabiliyor. B'de @ismihan'ın açtığı festival önerisi iki oyla kabul edilmiş. İki bilgisayar sonucu ayrı ayrı sayıp aynı sonuca ulaştı.
 
-![Düğüm B ekranı](docs/gorseller/site-dugum-b.jpg)
+![Düğüm B ekranı](docs/gorseller/site-dugum-b.jpeg)
 
 Üst bardaki `Bağlı · Pico` ve `gönderilen 6 · alınan 3` sayaçları radyo trafiğini gösterir.
 
