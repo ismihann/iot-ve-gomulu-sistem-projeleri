@@ -202,5 +202,5 @@ ortak-kursu-lora/
 ## Ekip
 
 <!-- İsimlerinizi ve GitHub kullanıcı adlarınızı buraya ekleyin -->
-- Ad Soyad ([@ismihann](https://github.com/ismihann))
-- Ad Soyad ([@bettwk](https://github.com/bettwk))
+- Ismihan Türkmenoğlu ([@ismihann](https://github.com/ismihann))
+- Rabia Betül Polat ([@bettwk](https://github.com/bettwk))
