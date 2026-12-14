@@ -202,5 +202,5 @@ ortak-kursu-lora/
 ## Ekip
 
 <!-- İsimlerinizi ve GitHub kullanıcı adlarınızı buraya ekleyin -->
-- Ad Soyad ([@kullanici](https://github.com/kullanici))
-- Ad Soyad ([@kullanici](https://github.com/kullanici))
+- Ad Soyad ([@ismihann](https://github.com/ismihann))
+- Ad Soyad ([@bettwk](https://github.com/bettwk))
