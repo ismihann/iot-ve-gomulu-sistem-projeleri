@@ -154,7 +154,7 @@ ortak-kursu-lora/
 
 - Her VERİ paketine ONAY gelir. Onay **1,5 sn + rastgele 0–0,4 sn** içinde gelmezse paket tekrar yollanır. Rastgele ek süre, iki tarafın aynı anda tekrar gönderip çakışmasını önler.
 - En çok **4 deneme** yapılır. Kaybolan olayı site, defterdeki boşluğu görünce senkron isteğiyle (`SNK`) geri ister.
-- Alıcı aynı paketi ikinci kez alırsa yine onay yollar ama satırı bilgisayara tekrar iletmez (son 32 paket hatırlanır).
+- Alıcı aynı paketi ikinci kez alırsa tekrar onay yollar ama satırı bilgisayara tekrar iletmez (son 32 paket hatırlanır).
 - Sıra numarası açılışta rastgele başlar. Böylece yeniden başlatılan Pico'nun paketleri "tekrar" sanılmaz.
 - LoRa paketi en çok 255 bayt olduğu için site 240 baytı aşan olayları göndermez.
 
